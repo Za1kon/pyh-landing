@@ -1,0 +1,150 @@
+.contact {
+  position: relative;
+  background: var(--color-bg2);
+  overflow: hidden;
+}
+
+.glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 200, 255, 0.1) 0%, transparent 70%);
+  left: 50%;
+  top: 30%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 7rem 3rem 5rem;
+  text-align: center;
+}
+
+.label {
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  line-height: 0.95;
+  margin-bottom: 1.5rem;
+
+  .accent { color: var(--color-primary); }
+}
+
+.sub {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 3rem;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(0, 200, 255, 0.1);
+  border-radius: 12px;
+  padding: 1.2rem 1.6rem;
+  text-align: left;
+  transition: border-color 0.25s, background 0.25s, transform 0.25s;
+
+  &:hover {
+    border-color: rgba(0, 200, 255, 0.4);
+    background: rgba(0, 200, 255, 0.05);
+    transform: translateX(4px);
+  }
+
+  strong {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 0.15rem;
+  }
+
+  span:not(.arrow) {
+    font-size: 0.88rem;
+    color: var(--color-text-muted);
+  }
+}
+
+.cardFb .cardIcon {
+  background: rgba(66, 103, 178, 0.2);
+  border-color: rgba(66, 103, 178, 0.3);
+  color: #6b8de3;
+}
+
+.cardIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  background: rgba(0, 200, 255, 0.1);
+  border: 1px solid rgba(0, 200, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.arrow {
+  margin-left: auto;
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  transition: transform 0.2s, color 0.2s;
+
+  .card:hover & {
+    transform: translateX(4px);
+    color: var(--color-primary);
+  }
+}
+
+.extra {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+
+  p {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+}
+
+.footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 1.5rem 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+
+  span {
+    font-size: 0.78rem;
+    color: rgba(122, 144, 176, 0.5);
+    letter-spacing: 0.5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .inner { padding: 5rem 1.5rem 3.5rem; }
+  .extra { flex-direction: column; gap: 0.5rem; }
+}
