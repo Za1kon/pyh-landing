@@ -42,7 +42,7 @@ export default function Contact() {
             </div>
             <div>
               <strong>Facebook</strong>
-              <span>Walter Castro</span>
+              <span>PYH Técnico en Refrigeración</span>
             </div>
             <span className={styles.arrow}>→</span>
           </a>
