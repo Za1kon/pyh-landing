@@ -4,7 +4,7 @@ const services = [
   {
     icon: '❄️',
     title: 'Aires acondicionados',
-    desc: 'Instalación, limpieza y reparación de equipos split y multi-split de todas las marcas.',
+    desc: 'Instalación, limpieza y reparación de equipos split de todas las marcas.',
   },
   {
     icon: '🧊',
