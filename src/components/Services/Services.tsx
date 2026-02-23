@@ -3,33 +3,33 @@ import styles from './Services.module.scss'
 const services = [
   {
     icon: '❄️',
-    title: 'Aires Acondicionados',
-    desc: 'Instalación, limpieza técnica y reparación de equipos split, multi-split y ventana de todas las marcas.',
+    title: 'Aires acondicionados',
+    desc: 'Instalación, limpieza y reparación de equipos split y multi-split de todas las marcas.',
   },
   {
     icon: '🧊',
-    title: 'Heladeras Familiares',
-    desc: 'Diagnóstico preciso y reparación de heladeras de una y dos puertas, no frost y convencionales.',
+    title: 'Heladeras familiares',
+    desc: 'Diagnóstico y reparación de heladeras de una y dos puertas, no frost y convencionales.',
   },
   {
     icon: '🏭',
-    title: 'Equipos Comerciales',
-    desc: 'Cámaras frigoríficas, exhibidoras verticales, freezers y equipos de uso intensivo para comercios.',
+    title: 'Equipos comerciales',
+    desc: 'Cámaras frigoríficas, exhibidoras, freezers y equipos de uso intensivo.',
   },
   {
     icon: '💨',
-    title: 'Carga de Gas',
-    desc: 'Recarga con gas certificado (R22, R410A, R134A) para heladeras y aires acondicionados.',
+    title: 'Carga de gas',
+    desc: 'Recarga con gas certificado para heladeras y aires acondicionados.',
   },
   {
     icon: '🔧',
-    title: 'Mantenimiento Preventivo',
-    desc: 'Revisiones programadas para evitar roturas costosas, mejorar el rendimiento y reducir el consumo.',
+    title: 'Mantenimiento',
+    desc: 'Revisiones periódicas para mantener el equipo en buen estado y evitar roturas.',
   },
   {
-    icon: '⚡',
-    title: 'Atención Urgente',
-    desc: 'Coordinamos visita el mismo día o al siguiente. El frío no espera y nosotros tampoco.',
+    icon: '🛠️',
+    title: 'Diagnóstico',
+    desc: 'Si no sabés qué tiene tu equipo, paso a revisarlo y te cuento qué encontré.',
   },
 ]
 
@@ -37,10 +37,10 @@ export default function Services() {
   return (
     <section className={styles.services} id="servicios">
       <div className={styles.header}>
-        <p className={styles.label}>Lo que hacemos</p>
+        <p className={styles.label}>En qué puedo ayudarte</p>
         <h2 className={styles.title}>Servicios</h2>
         <p className={styles.desc}>
-          Todo lo que necesitás para mantener tus equipos de frío funcionando al máximo.
+          Trabajo con todo tipo de equipos de frío, tanto para el hogar como para el comercio.
         </p>
       </div>
 

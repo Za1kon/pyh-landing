@@ -2,13 +2,25 @@ import type { Metadata } from 'next'
 import './globals.scss'
 
 export const metadata: Metadata = {
-  title: 'P&H Refrigeración · Servicio Técnico',
+  title: 'Walter Castro · Técnico en Refrigeración | Provincia de Buenos Aires',
   description:
-    'Servicio técnico profesional en refrigeración. Instalación, reparación y mantenimiento de aires acondicionados y heladeras familiares y comerciales. Zona GBA. WhatsApp: 11-3280-4103.',
-  keywords: ['refrigeración', 'aire acondicionado', 'heladeras', 'servicio técnico', 'GBA', 'reparación'],
+    'Walter Castro, técnico independiente en refrigeración en la provincia de Buenos Aires. Reparación e instalación de aires acondicionados y heladeras familiares y comerciales. WhatsApp: 11-3280-4103.',
+  keywords: [
+    'técnico refrigeración Buenos Aires',
+    'reparación aire acondicionado Buenos Aires',
+    'reparación heladeras Buenos Aires',
+    'servicio técnico aires acondicionados provincia Buenos Aires',
+    'técnico heladeras comerciales Buenos Aires',
+    'instalación aire acondicionado Buenos Aires',
+    'carga de gas heladera Buenos Aires',
+    'técnico refrigeración GBA',
+    'Walter Castro refrigeración',
+    'P&H refrigeración',
+  ],
   openGraph: {
-    title: 'P&H Refrigeración · Servicio Técnico',
-    description: 'Instalación, reparación y mantenimiento de aires y heladeras en GBA.',
+    title: 'Walter Castro · Técnico en Refrigeración | Provincia de Buenos Aires',
+    description:
+      'Técnico independiente en refrigeración. Reparación e instalación de aires y heladeras en la provincia de Buenos Aires.',
     locale: 'es_AR',
     type: 'website',
   },

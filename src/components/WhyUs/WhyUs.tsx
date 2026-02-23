@@ -3,23 +3,23 @@ import styles from './WhyUs.module.scss'
 const reasons = [
   {
     num: '01',
-    title: 'Técnico con experiencia real',
-    desc: 'No mandamos a cualquiera. Walter atiende personalmente cada trabajo con años de oficio en refrigeración.',
+    title: 'Te atiendo yo directamente',
+    desc: 'No mando a nadie en mi lugar. Soy yo quien va, revisa y repara.',
   },
   {
     num: '02',
-    title: 'Diagnóstico honesto',
-    desc: 'Te decimos exactamente qué tiene el equipo y cuánto va a costar antes de tocar nada.',
+    title: 'Te cuento qué tiene antes de arrancar',
+    desc: 'Siempre te explico el diagnóstico y el precio antes de hacer cualquier cosa.',
   },
   {
     num: '03',
-    title: 'Respuesta el mismo día',
-    desc: 'Coordinamos turno rápido porque sabemos que un equipo roto en verano no puede esperar.',
+    title: 'Trato de responder rápido',
+    desc: 'Entiendo que un equipo roto suele ser urgente. Hago lo posible para coordinar pronto.',
   },
   {
     num: '04',
-    title: 'Garantía en repuestos y mano de obra',
-    desc: 'Usamos piezas de calidad y dejamos todo asentado. Si algo falla, volvemos.',
+    title: 'Trabajo con honestidad',
+    desc: 'Si un equipo no tiene reparación o no vale ya la pena hacerlo, te lo digo. No cobro por trabajo deshonesto.',
   },
 ]
 
@@ -28,22 +28,22 @@ export default function WhyUs() {
     <section className={styles.section} id="nosotros">
       <div className={styles.inner}>
         <div className={styles.text}>
-          <p className={styles.label}>Por qué elegirnos</p>
+          <p className={styles.label}>Cómo trabajo</p>
           <h2>
-            Trabajo serio,<br />
-            <span className={styles.accent}>precio justo.</span>
+            Directo y sin<br />
+            <span className={styles.accent}>vueltas.</span>
           </h2>
           <p className={styles.desc}>
-            Somos un servicio técnico familiar con trayectoria en la zona.
-            Atendemos hogares, comercios y empresas con el mismo compromiso de siempre.
+            Soy técnico independiente. Trabajo en la provincia de Buenos Aires
+            atendiendo hogares, comercios y depósitos.
           </p>
           <a
-            href="https://wa.me/5491132804103"
+            href="https://wa.me/5491132804103?text=Hola%20Walter%2C%20vengo%20de%20tu%20p%C3%A1gina%20web"
             target="_blank"
             rel="noreferrer"
             className={styles.cta}
           >
-            Hablá con Walter →
+            Escribime por WhatsApp →
           </a>
         </div>
 

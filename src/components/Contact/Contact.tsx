@@ -1,8 +1,8 @@
 import styles from './Contact.module.scss'
 
 export default function Contact() {
-  const waLink = 'https://wa.me/5491132804103?text=Hola%20Walter%2C%20necesito%20un%20presupuesto'
-  const fbLink = 'https://www.facebook.com/WalterCastro'
+  const waLink = 'https://wa.me/5491132804103?text=Hola%20Walter%2C%20vengo%20de%20tu%20p%C3%A1gina%20web'
+  const fbLink = 'https://www.facebook.com/profile.php?id=100063560045826&locale=es_LA'
 
   return (
     <section className={styles.contact} id="contacto">
@@ -11,12 +11,12 @@ export default function Contact() {
       <div className={styles.inner}>
         <p className={styles.label}>Contacto</p>
         <h2 className={styles.title}>
-          ¿Tu equipo<br />
-          <span className={styles.accent}>necesita atención?</span>
+          ¿Necesitás<br />
+          <span className={styles.accent}>que pase a ver?</span>
         </h2>
         <p className={styles.sub}>
-          Escribinos por WhatsApp y coordinamos una visita.
-          Rápido, sin burocracia, con solución real.
+          Escribime por WhatsApp y te respondo. Coordinamos una visita
+          según tu disponibilidad y la mía.
         </p>
 
         <div className={styles.cards}>
@@ -49,13 +49,13 @@ export default function Contact() {
         </div>
 
         <div className={styles.extra}>
-          <p>🕐 Lunes a sábados · Zona GBA</p>
+          <p>🕐 Lunes a sábados · Provincia de Buenos Aires</p>
           <p>💳 Efectivo y tarjetas</p>
         </div>
       </div>
 
       <footer className={styles.footer}>
-        <span>© {new Date().getFullYear()} P&amp;H Servicio Técnico en Refrigeración · Walter Castro</span>
+        <span>© {new Date().getFullYear()} P&amp;H Refrigeración · Walter Castro</span>
       </footer>
     </section>
   )
